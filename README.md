@@ -4,13 +4,18 @@ This project is a Python Flask API that serves as a wrapper for the [Visual Cros
 
 You can find the original project idea here: https://roadmap.sh/projects/weather-api-wrapper-service
 
+## Features
+
+*   **Rate Limiting:** Implemented using `flask-limiter` to prevent abuse and manage request traffic.
+*   **Caching:** Integrated `redis` and `flask-caching` to cache weather data, reducing external API calls and improving response times.
+
 ## Credits
 
 Weather data is provided by the **Visual Crossing Weather API**. You will need a valid API key from their service to use this application.
 
 ## Installation
 
-1. **Prerequisites**: Ensure you have Python installed on your machine.
+1. **Prerequisites**: Ensure you have Python installed on your machine. You will also need a running **Redis** server.
 
 2. **Install Dependencies**:
    Run the following command to install the required libraries listed in `requirements.txt`:
@@ -24,6 +29,7 @@ Weather data is provided by the **Visual Crossing Weather API**. You will need a
    **File:** `.env`
    ```env
    VC_API_KEY=your_visual_crossing_api_key_here
+   REDIS_URL=redis://localhost:6379/0
    ```
 
 ## Usage

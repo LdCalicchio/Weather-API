@@ -2,6 +2,8 @@
 
 This project is a Python Flask API that serves as a wrapper for the [Visual Crossing Weather API](https://www.visualcrossing.com/). It simplifies the process of retrieving weather forecasts and historical data for specific locations and dates.
 
+You can find the original project idea here: https://roadmap.sh/projects/weather-api-wrapper-service
+
 ## Credits
 
 Weather data is provided by the **Visual Crossing Weather API**. You will need a valid API key from their service to use this application.
